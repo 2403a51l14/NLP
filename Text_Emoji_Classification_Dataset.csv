@@ -1,0 +1,22 @@
+Section,Field,Content
+Introduction,Description,Text emoji classification helps NLP models interpret emojis embedded in text.
+Introduction,Key Points,Emojis convey tone; add semantic richness; influence sentiment and intent.
+Introduction,Examples,😀 ❤️ 😡 🤔
+Importance,Description,Understanding emojis improves interpretation of user-generated content.
+Importance,Key Points,Better sentiment analysis; improved conversation agents; richer context extraction.
+Importance,Use Case Example,“I love this ❤️” → strong positive sentiment.
+Challenges,Description,Emojis vary across contexts and cultures.
+Challenges,Key Points,Polysemy; sarcasm; regional usage; context dependence; evolving emoji sets.
+Challenges,Examples,🙏 meaning differs by culture.
+Techniques,Description,ML and DL methods for emoji classification.
+Techniques,Methods,"Rule-based, SVM, Logistic Regression, RNN/LSTM, Transformers, multimodal."
+Techniques,Notes,Modern transformer models outperform traditional ML.
+Datasets,Description,Widely used datasets for emoji prediction and classification.
+Datasets,Dataset 1,EmojiNet
+Datasets,Dataset 2,Twitter Emoji Dataset
+Datasets,Dataset 3,SemEval Emoji Prediction
+Applications,Description,Real-world domains benefiting from emoji classification.
+Applications,Key Uses,Chatbots; moderation; trend analysis; recommendation systems.
+Applications,Example,Detecting coded harassment using emojis.
+Conclusion,Summary,Emoji classification is vital for modern NLP.
+Conclusion,Key Takeaway,Emojis significantly influence text interpretation.
